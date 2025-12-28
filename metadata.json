@@ -1,0 +1,7 @@
+{
+  "name": "SeherMitra",
+  "description": "A hyper-local marketplace for street food and labor exchange, featuring a high-fidelity design inspired by Apple and Playbook.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
